@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Защита авторских прав в Интернете</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="pages/basics.html">Основы</a></li>
+                <li><a href="pages/protection.html">Защита</a></li>
+                <li><a href="pages/licenses.html">Лицензии</a></li>
+                <li><a href="pages/resources.html">Ресурсы</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="hero">
+            <h1>Защита авторских прав в Интернете</h1>
+            <p>Обучающий портал для создателей контента</p>
+        </section>
+        
+        <section class="features">
+            <div class="feature-card">
+                <h3>Основы права</h3>
+                <p>Изучите фундаментальные принципы авторского права</p>
+            </div>
+            <div class="feature-card">
+                <h3>Практическая защита</h3>
+                <p>Узнайте эффективные методы защиты вашего контента</p>
+            </div>
+            <div class="feature-card">
+                <h3>Лицензии</h3>
+                <p>Разберитесь с типами лицензий Creative Commons</p>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2024 Защита авторских прав. Лицензия CC BY-SA</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+<!-- Герой-секция -->
+<section class="hero">
+    <h1>Защита авторских прав в Интернете</h1>
+    <p>Научитесь защищать свои произведения эффективно и законно</p>
+    <div class="hero-buttons">
+        <button class="btn btn-primary btn-lg" onclick="showPage('basics')">
+            <i>🎓</i> Начать обучение
+        </button>
+        <button class="btn btn-outline-primary btn-lg" onclick="showPage('resources')">
+            <i>📚</i> Полезные ресурсы
+        </button>
+        <button class="btn btn-secondary btn-lg btn-copy" data-copy="https://ваш-сайт.ru">
+            <i>📋</i> Скопировать ссылку
+        </button>
+    </div>
+</section>
+
+<!-- Кнопки действий -->
+<div class="action-buttons">
+    <button class="btn btn-success btn-icon" onclick="downloadGuide()">
+        <i>📥</i> Скачать руководство (PDF)
+    </button>
+    <button class="btn btn-warning btn-icon" onclick="showNotification('Функция в разработке', 'info')">
+        <i>🎥</i> Видео-уроки
+    </button>
+    <button class="btn btn-danger btn-icon" onclick="showEmergencyGuide()">
+        <i>🚨</i> Срочная помощь
+    </button>
+</div>
+<!-- Модальное окно для срочной помощи -->
+<div id="emergencyModal" class="modal">
+    <div class="modal-content">
+        <span class="modal-close">&times;</span>
+        <h3>🚨 Срочная помощь</h3>
+        <p>Если ваши права нарушены:</p>
+        <ol>
+            <li>Соберите доказательства (скриншоты, ссылки)</li>
+            <li>Составьте претензию нарушителю</li>
+            <li>Обратитесь к юристу</li>
+        </ol>
+        <button class="btn btn-danger" onclick="downloadClaimTemplate()">
+            📋 Скачать шаблон претензии
+        </button>
+    </div>
+</div>
